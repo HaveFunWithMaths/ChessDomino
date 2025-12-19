@@ -1,4 +1,4 @@
-// Game types and logic for The Broken Grid puzzle
+// Game types and logic for Chess Domino puzzle
 
 export interface Position {
     row: number;

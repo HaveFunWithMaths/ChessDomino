@@ -1,4 +1,4 @@
-// The Broken Grid - Main Application
+// Chess Domino - Main Application
 // A puzzle demonstrating the Mutilated Chessboard Problem
 
 import { useState, useCallback, useEffect, useMemo } from 'react';
@@ -181,10 +181,10 @@ function App() {
         animate={{ opacity: 1, y: 0 }}
       >
         <h1 className="text-3xl md:text-4xl font-bold text-slate-700 mb-2">
-          The Broken Grid
+          Chess Domino
         </h1>
         <p className="text-slate-500 text-sm md:text-base">
-          Fill the grid with dominos. Each covers exactly 2 squares.
+          Fill the grid with dominos. Each covers exactly 2 squares. Fill only Vertically or Horizonatally but not diagnolly..
         </p>
       </motion.div>
 
